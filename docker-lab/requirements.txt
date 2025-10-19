@@ -1,0 +1,3 @@
+Flask==3.0.0
+# Use the binary wheel of psycopg2 to avoid needing libpq/pg_config at build time
+psycopg2-binary==2.9.9
